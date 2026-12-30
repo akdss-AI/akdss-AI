@@ -20,7 +20,7 @@ Building complete intelligent applications by combining software engineering, ba
 
 # 👩‍💻 About Me
 
-- 🎓 BS Software Engineering student at **Virtual University of Pakistan**
+- 🎓 BS Software Engineering student
 - 🤖 Progressing toward **AI Product Engineering & AI Engineering**
 - 🐍 Strong foundation in **Python, OOP and problem solving**
 - ⚡ Building backend systems and REST APIs with **FastAPI**
